@@ -296,3 +296,73 @@ To update an existing V37 GitHub deployment: replace `app.js`, `data.js` and `da
 - The matches on 14 January 2025, 11 February 2025, and 24 November 2026 are unified in the head-to-head profile: **3 played, 3 wins, 17 goals for, 3 goals against**.
 - All match results, player statistics, tournament records, current streaks and MVP points are unchanged.
 - **GitHub update from V39:** Replace `data.json` and `data.js`; `README.md` is optional.
+
+
+## V41 — HBC Week 4 results, PRIMETIME consolidation
+
+- **Coastie Sevens (26-11), Hibiscus Coast Mixed:** 10–3 W, 13 recorded appearances, 10 player goals, selected MOTM Niva Smith. Removed the completed 27 November 2026 upcoming fixture.
+- **PRIMETIME (26-12), Hibiscus Coast Mens:** 13–1 W, 10 recorded appearances, 12 player goals plus one opposition own goal, official MOTM Connagh Webb. There was no MVP vote breakdown supplied for this match, so none was invented; existing points remain at 33 and the men's chart labels this fixture's voting as pending.
+- **Opponent consolidation:** `25-9` (5 December 2025, 12–0) was historically named **Prime Time Players**. That name and opponent ID are now **PRIMETIME**, shared with `26-12`. The two-game head-to-head record is 2 wins, 25 goals for and 1 against. The spreadsheet rebuild script also preserves the confirmed PRIMETIME and WWPest names for historical games.
+- **Week 4 date convention:** Coastie Sevens was already scheduled for Friday 27 November 2026 in the V40 archive. PRIMETIME was supplied as the other Week 4 result without a separate calendar date, so it is provisionally recorded on 27 November as the same matchday. Correct that date if a different day is subsequently confirmed.
+- **Updated totals:** 46 all-time games, 249 team goals; 2026/27: 12 wins, 103 scored, 16 conceded; 9 remaining listed fixtures, 33 recorded HBC men's MVP votes. The club's ongoing winning run is now 12 matches. Existing tournament pages and top-three winning streaks remain intact.
+
+**GitHub update from V40:** Replace `data.json` and `data.js` for the live site. Update `build_data.py` if you retain that source rebuild utility. README is optional. No application, stylesheet, portrait or shirt assets were changed.
+
+
+## V42 — Football Fix Albany Summer Tournament results (28 November 2026)
+
+Built from the full V41 archive, preserving all past seasons, player portraits, shirt-number
+art, WWPest/PRIMETIME H2H aliases, winning-streak cards and MVP votes.
+
+Tournament: **Football Fix Albany Summer Tournament 2026**, 28 November 2026, Albany,
+finished **Plate semi-finalists**. Games, in exact play order (all are separate matches with
+`competition` set to the registered tournament name and the same `tournamentId`):
+
+1. `26-13` Game 1 — Last Minute FC **2–0 W**, Leo Cunneen and Cayden Steffener scored (9 players).
+2. `26-14` Game 2 — Trolls United **0–4 L** (9 players).
+3. `26-15` Game 3 — Washed FC **0–3 L** (10 players incl. William Healey).
+4. `26-16` Game 4 — William Green Boys FC **0–6 L** (10 players).
+5. `26-17` Plate quarter-final — Raw Beef **4–2 W** (10 players). Cayden Steffener
+   scored twice, Connor Passingham once and Christian Collins once. All four goals
+   now have confirmed scorers; `ownGoals` remains 0, with no `unassignedGoals` field.
+6. `26-18` Plate semi-final — Koru Black Ops **0–1 L** (9 players, Oliver Graham
+   absent; William Healey present).
+
+Lineups resolve Olly=Oliver Graham, Cayden=Cayden Steffener, Connor=Connor Passingham,
+Christian=Christian Collins, Fabi=Fabiano Jesus, Connagh=Connagh Webb, Tom=Tom Barnett,
+William=William Healey. The players previously recorded as `Connor B` and `Leo`
+are now confirmed as **Connor Benest** and **Leo Cunneen**. They are separate player
+records with six appearances each; do not merge Connor Benest into Connor Passingham.
+
+**Tom Barnett: overall Tournament MOTM** (one tournament award, `tournamentMOTM`).
+No individual game's MOTM was supplied; all six games use `motmStatus:'not-recorded'`
+with `motm:0` for their players. `allPlayers` now adds the one overall tournament
+MOTM to Tom once **per included event** in the season, tournament and career
+leaderboards — no double count across six games. His player profile and the tournament
+page show the honour explicitly. No MVP votes are added.
+
+Tournament totals: **6 played, 2 wins, 0 draws, 4 losses, 6 GF, 16 GA, 57
+appearances** (match appearances). Season 2026/27 now **18 played, 14 wins, 0 draws,
+4 losses, 109 GF, 32 GA**; career **52 played, 255 GF**. The first tournament win
+extends the longest winning streak from 12 to **13** (then Trolls United ends it).
+The three longest winning streaks remain the only streaks shown on Records.
+
+For future results: include `unassignedGoals` only when the final team score
+is higher than credited player goals plus confirmed opposition own goals. A
+tournament-wide MOTM belongs on `tournaments[].tournamentMOTM`, not on each match.
+
+
+## V43 — Albany scorer and player-name corrections (1 December 2026)
+
+Built from V42. In `26-17` vs Raw Beef (4–2 W), Cayden Steffener is credited with
+**two goals**, Connor Passingham with **one**, and Christian Collins with **one**.
+Removed the formerly unassigned fourth goal (`unassignedGoals`) because the scorer
+is now known. Team score and overall GF remain unchanged.
+
+Renamed the six Albany appearances of `Connor B` to **Connor Benest**, and the six
+appearances of `Leo` to **Leo Cunneen**, including Leo's goal vs Last Minute FC.
+These remain distinct players from other Connors. All 52 matches, tournament awards,
+33 MVP votes, and previous results remain untouched. Club team total is still
+255 all-time goals across 52 matches.
+
+**GitHub update from V42:** Replace `data.json` and `data.js`. README is optional.

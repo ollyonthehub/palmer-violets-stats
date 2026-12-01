@@ -1728,8 +1728,8 @@
       "competition": "Hibiscus Coast Mens",
       "phase": "League",
       "date": "2025-12-05",
-      "opponent": "Prime Time Players",
-      "opponentId": "Prime Time Players",
+      "opponent": "PRIMETIME",
+      "opponentId": "PRIMETIME",
       "gf": 12,
       "ga": 0,
       "ownGoals": 0,
@@ -2745,9 +2745,533 @@
           "motm": 0
         }
       ]
+    },
+    {
+      "id": "26-11",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mixed",
+      "phase": "League",
+      "date": "2026-11-27",
+      "opponent": "Coastie Sevens",
+      "opponentId": "Coastie Sevens",
+      "gf": 10,
+      "ga": 3,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Niva Smith",
+          "goals": 1,
+          "motm": 1
+        },
+        {
+          "name": "Mika",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Sofia Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Max Boundy",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Taj Oliver",
+          "goals": 3,
+          "motm": 0
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 0,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-12",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mens",
+      "phase": "League",
+      "date": "2026-11-27",
+      "opponent": "PRIMETIME",
+      "opponentId": "PRIMETIME",
+      "gf": 13,
+      "ga": 1,
+      "ownGoals": 1,
+      "players": [
+        {
+          "name": "Cayden Steffener",
+          "goals": 3,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 1,
+          "motm": 1
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Max Boundy",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Taj Oliver",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 3,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-13",
+      "season": "2026/27",
+      "competition": "Football Fix Albany Summer Tournament 2026",
+      "tournamentId": "football-fix-albany-summer-2026",
+      "phase": "Game 1",
+      "date": "2026-11-28",
+      "opponent": "Last Minute FC",
+      "opponentId": "Last Minute FC",
+      "gf": 2,
+      "ga": 0,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Benest",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 1,
+          "motm": 0
+        }
+      ],
+      "motmStatus": "not-recorded"
+    },
+    {
+      "id": "26-14",
+      "season": "2026/27",
+      "competition": "Football Fix Albany Summer Tournament 2026",
+      "tournamentId": "football-fix-albany-summer-2026",
+      "phase": "Game 2",
+      "date": "2026-11-28",
+      "opponent": "Trolls United",
+      "opponentId": "Trolls United",
+      "gf": 0,
+      "ga": 4,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Benest",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        }
+      ],
+      "motmStatus": "not-recorded"
+    },
+    {
+      "id": "26-15",
+      "season": "2026/27",
+      "competition": "Football Fix Albany Summer Tournament 2026",
+      "tournamentId": "football-fix-albany-summer-2026",
+      "phase": "Game 3",
+      "date": "2026-11-28",
+      "opponent": "Washed FC",
+      "opponentId": "Washed FC",
+      "gf": 0,
+      "ga": 3,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Benest",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        }
+      ],
+      "motmStatus": "not-recorded"
+    },
+    {
+      "id": "26-16",
+      "season": "2026/27",
+      "competition": "Football Fix Albany Summer Tournament 2026",
+      "tournamentId": "football-fix-albany-summer-2026",
+      "phase": "Game 4",
+      "date": "2026-11-28",
+      "opponent": "William Green Boys FC",
+      "opponentId": "William Green Boys FC",
+      "gf": 0,
+      "ga": 6,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Benest",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        }
+      ],
+      "motmStatus": "not-recorded"
+    },
+    {
+      "id": "26-17",
+      "season": "2026/27",
+      "competition": "Football Fix Albany Summer Tournament 2026",
+      "tournamentId": "football-fix-albany-summer-2026",
+      "phase": "Plate quarter-final",
+      "date": "2026-11-28",
+      "opponent": "Raw Beef",
+      "opponentId": "Raw Beef",
+      "gf": 4,
+      "ga": 2,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Benest",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        }
+      ],
+      "motmStatus": "not-recorded"
+    },
+    {
+      "id": "26-18",
+      "season": "2026/27",
+      "competition": "Football Fix Albany Summer Tournament 2026",
+      "tournamentId": "football-fix-albany-summer-2026",
+      "phase": "Plate semi-final",
+      "date": "2026-11-28",
+      "opponent": "Koru Black Ops",
+      "opponentId": "Koru Black Ops",
+      "gf": 0,
+      "ga": 1,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Cayden Steffener",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Benest",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        }
+      ],
+      "motmStatus": "not-recorded"
     }
   ],
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-12-01",
   "notes": [
     "Read-only public statistics. Source data updated through audited records.",
     "Hibiscus Coast Mixed Running on Prosecco match date confirmed as 16 October 2026; Cayden Steffener confirmed as MOTM.",
@@ -2763,7 +3287,10 @@
     "2026/27: Football Fix Albany Summer Tournament 2026 registered for 28 November 2026. Its matches will use tournamentId football-fix-albany-summer-2026 and the tournament name as their competition; tournament matches count for season and all-time stats, but do not earn HBC Mens MVP vote points.",
     "20 November 2026: Real Mid 10–0 (Hibiscus Coast Mens; William Healey MOTM, 7 votes; Jamison Lawrence 3 votes). Bare Biscuits 10–3 (Hibiscus Coast Mixed; Oliver Graham chosen MOTM; 1 opposition own goal). Mika listed under the name provided; Sophia matched to existing Sofia Barnett record. Both fixtures marked complete.",
     "24 November 2026 Warkworth Mixed: Vardy’s Party 8–1 (Cayden Steffener 3, Joshua Passingham 3, Jamison Lawrence 2; MOTM Tama Coory), and WWPest 9–1 (Oliver Graham 3, Jamison Lawrence 2, Cayden Steffener 2, Joshua Passingham 1, Max Boundy 1; MOTM Tom Barnett). First match 10 appearances, second 9. Daniel Saric made his club debut against Vardy’s Party and did not play the second game. Josh Passingham entered as existing Joshua Passingham to preserve combined player history; both fixtures removed from upcoming. No MVP votes are awarded for Warkworth Mixed.",
-    "24 November 2026: Confirmed historic and current WWPest matches all refer to the same side. Their opponent display names and IDs are now unified as WWPest for combined head-to-head statistics."
+    "24 November 2026: Confirmed historic and current WWPest matches all refer to the same side. Their opponent display names and IDs are now unified as WWPest for combined head-to-head statistics.",
+    "HBC Week 4 (27 November 2026): Hibiscus Coast Mixed Coastie Sevens 10–3 (13 appearances; Taj Oliver 3, Christian Collins 2, Cayden Steffener 1, Connor Passingham 1, Connagh Webb 1, William Healey 1, Niva Smith 1; selected MOTM Niva Smith). HBC Mens PRIMETIME 13–1 (10 appearances; Jamison Lawrence 3, Cayden Steffener 3, Fabiano Jesus 2, Christian Collins 2, Connagh Webb 1, Taj Oliver 1, opposition own goal 1; MOTM Connagh Webb). PRIMETIME is the existing former Prime Time Players opponent (2025/26); both seasons share one opponentId. Only Coastie Sevens had an explicitly recorded 27 November fixture; the PRIMETIME date is provisionally set to the same HBC Week 4 matchday. No new men’s MVP vote counts were provided.",
+    "Football Fix Albany Summer Tournament 2026 (28 November): six matches (2W, 4L; 6 GF, 16 GA); Plate semi-finalists. Last Minute FC 2–0 (Leo Cunneen 1, Cayden Steffener 1), Trolls United 0–4, Washed FC 0–3, William Green Boys FC 0–6, Plate quarter-final Raw Beef 4–2 (Cayden Steffener 2, Connor Passingham 1, Christian Collins 1), Plate semi-final Koru Black Ops 0–1. Tom Barnett was overall Tournament MOTM, with no individual match awards provided. Tournament participants include distinct players Connor Benest and Leo Cunneen. No tournament MVP votes.",
+    "V43 correction (1 December 2026): Raw Beef Plate quarter-final goals were Cayden Steffener 2, Connor Passingham 1, Christian Collins 1; no unassigned goal. Tournament player aliases updated across all six lineups: Connor B = Connor Benest and Leo = Leo Cunneen, each with six appearances."
   ],
   "awards": {
     "2024/25": {
@@ -2786,16 +3313,6 @@
     }
   },
   "upcomingFixtures": [
-    {
-      "id": "up-2026-11-27-hbcmixed-coastie-sevens",
-      "date": "2026-11-27",
-      "season": "2026/27",
-      "competition": "Hibiscus Coast Mixed",
-      "opponent": "Coastie Sevens",
-      "venue": "Stanmore Bay Park",
-      "kickoff": "6:00pm",
-      "field": "2B"
-    },
     {
       "id": "up-2026-27-wwmixed-05",
       "date": "2026-12-01",
@@ -2932,7 +3449,9 @@
       "location": "Albany",
       "venue": null,
       "format": "One-day tournament",
-      "notes": "Fixtures, kick-off times and format details will be added when confirmed."
+      "notes": "Six games played on 28 November 2026 (Games 1–4, Plate quarter-final, Plate semi-final). Tom Barnett won the overall Tournament MOTM award. In the 4–2 win against Raw Beef, Cayden Steffener scored twice, Connor Passingham once and Christian Collins once.",
+      "finish": "Plate semi-finalists",
+      "tournamentMOTM": "Tom Barnett"
     }
   ]
 }

@@ -3269,9 +3269,127 @@
         }
       ],
       "motmStatus": "not-recorded"
+    },
+    {
+      "id": "26-19",
+      "season": "2026/27",
+      "competition": "Warkworth Mixed",
+      "phase": "League",
+      "date": "2026-12-01",
+      "opponent": "Welcome to BP",
+      "opponentId": "Welcome to BP",
+      "gf": 1,
+      "ga": 2,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Max Boundy",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tama Coory",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Joshua Passingham",
+          "goals": 1,
+          "motm": 1
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-20",
+      "season": "2026/27",
+      "competition": "Warkworth Mixed",
+      "phase": "League",
+      "date": "2026-12-01",
+      "opponent": "First IX",
+      "opponentId": "First IX",
+      "gf": 9,
+      "ga": 1,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Max Boundy",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Tama Coory",
+          "goals": 2,
+          "motm": 1
+        },
+        {
+          "name": "Joshua Passingham",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 1,
+          "motm": 0
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "notes": [
     "Read-only public statistics. Source data updated through audited records.",
     "Hibiscus Coast Mixed Running on Prosecco match date confirmed as 16 October 2026; Cayden Steffener confirmed as MOTM.",
@@ -3290,7 +3408,11 @@
     "24 November 2026: Confirmed historic and current WWPest matches all refer to the same side. Their opponent display names and IDs are now unified as WWPest for combined head-to-head statistics.",
     "HBC Week 4 (27 November 2026): Hibiscus Coast Mixed Coastie Sevens 10–3 (13 appearances; Taj Oliver 3, Christian Collins 2, Cayden Steffener 1, Connor Passingham 1, Connagh Webb 1, William Healey 1, Niva Smith 1; selected MOTM Niva Smith). HBC Mens PRIMETIME 13–1 (10 appearances; Jamison Lawrence 3, Cayden Steffener 3, Fabiano Jesus 2, Christian Collins 2, Connagh Webb 1, Taj Oliver 1, opposition own goal 1; MOTM Connagh Webb). PRIMETIME is the existing former Prime Time Players opponent (2025/26); both seasons share one opponentId. Only Coastie Sevens had an explicitly recorded 27 November fixture; the PRIMETIME date is provisionally set to the same HBC Week 4 matchday. No new men’s MVP vote counts were provided.",
     "Football Fix Albany Summer Tournament 2026 (28 November): six matches (2W, 4L; 6 GF, 16 GA); Plate semi-finalists. Last Minute FC 2–0 (Leo Cunneen 1, Cayden Steffener 1), Trolls United 0–4, Washed FC 0–3, William Green Boys FC 0–6, Plate quarter-final Raw Beef 4–2 (Cayden Steffener 2, Connor Passingham 1, Christian Collins 1), Plate semi-final Koru Black Ops 0–1. Tom Barnett was overall Tournament MOTM, with no individual match awards provided. Tournament participants include distinct players Connor Benest and Leo Cunneen. No tournament MVP votes.",
-    "V43 correction (1 December 2026): Raw Beef Plate quarter-final goals were Cayden Steffener 2, Connor Passingham 1, Christian Collins 1; no unassigned goal. Tournament player aliases updated across all six lineups: Connor B = Connor Benest and Leo = Leo Cunneen, each with six appearances."
+    "V43 correction (1 December 2026): Raw Beef Plate quarter-final goals were Cayden Steffener 2, Connor Passingham 1, Christian Collins 1; no unassigned goal. Tournament player aliases updated across all six lineups: Connor B = Connor Benest and Leo = Leo Cunneen, each with six appearances.",
+    "V44: First reports for Welcome to BP and First IX were provisional before final scores were confirmed.",
+    "V45 (1 December 2026) confirmed Warkworth Mixed scores: Palmer Violets lost 1–2 to Welcome to BP (Joshua Passingham 1 goal and MOTM) and beat First IX 9–1 (Tama Coory 2, Joshua Passingham 2, Cayden Steffener 2, Max Boundy 1, Tom Barnett 1, Connor Passingham 1; Tama Coory MOTM). Full lineups were not supplied. Both are official completed results; each match is flagged lineupStatus=partial. The named goalscorers and MOTM are confirmed to have appeared, but other players are NOT guessed. Individual appearance totals may rise when the full lineups are supplied. 2026/27 HBC Mens MVP votes unchanged.",
+    "V46 (2 December 2026): confirmed the full nine-player lineup in both Warkworth Mixed games played on 1 December against Welcome to BP and First IX: Oliver Graham, Connor Passingham, William Healey, Max Boundy, Tama Coory, Joshua Passingham, Jamison Lawrence, Cayden Steffener and Tom Barnett. Both match lineupStatus=partial markers removed. 11 additional previously unrecorded individual match appearances credited; the scores, goalscorers, MOTM, match totals, tournament statistics, winning streak record and MVP votes are unchanged.",
+    "2 December 2026: Six Palmer Violets HBC pool fixtures for 4, 11 and 18 December 2026 added from the published Sporty fixtures screenshots, with kick-off times and fields. Other teams’ fixtures excluded. No match results or statistics changed."
   ],
   "awards": {
     "2024/25": {
@@ -3314,24 +3436,24 @@
   },
   "upcomingFixtures": [
     {
-      "id": "up-2026-27-wwmixed-05",
-      "date": "2026-12-01",
+      "id": "up-2026-12-04-hbcmens-northern-soul",
+      "date": "2026-12-04",
       "season": "2026/27",
-      "competition": "Warkworth Mixed",
-      "opponent": "Welcome to BP",
-      "venue": "Shoesmith Domain",
-      "kickoff": "5:45pm",
-      "field": "SF2"
+      "competition": "Hibiscus Coast Mens",
+      "opponent": "Northern Soul",
+      "venue": "Stanmore Bay Park",
+      "kickoff": "6:15pm",
+      "field": "3A"
     },
     {
-      "id": "up-2026-27-wwmixed-06",
-      "date": "2026-12-01",
+      "id": "up-2026-12-04-hbcmixed-two-spoons",
+      "date": "2026-12-04",
       "season": "2026/27",
-      "competition": "Warkworth Mixed",
-      "opponent": "First IX",
-      "venue": "Shoesmith Domain",
-      "kickoff": "6:30pm",
-      "field": "SF4"
+      "competition": "Hibiscus Coast Mixed",
+      "opponent": "Two Spoons",
+      "venue": "Stanmore Bay Park",
+      "kickoff": "7:00pm",
+      "field": "2B"
     },
     {
       "id": "up-2026-27-wwmixed-07",
@@ -3354,6 +3476,26 @@
       "field": "SF7"
     },
     {
+      "id": "up-2026-12-11-hbcmixed-west-orewa-knights-m",
+      "date": "2026-12-11",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mixed",
+      "opponent": "West Orewa Knights M",
+      "venue": "Stanmore Bay Park",
+      "kickoff": "6:15pm",
+      "field": "3B"
+    },
+    {
+      "id": "up-2026-12-11-hbcmens-real-mid",
+      "date": "2026-12-11",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mens",
+      "opponent": "Real Mid",
+      "venue": "Stanmore Bay Park",
+      "kickoff": "7:00pm",
+      "field": "2A"
+    },
+    {
       "id": "up-2026-27-wwmixed-09",
       "date": "2026-12-15",
       "season": "2026/27",
@@ -3372,6 +3514,26 @@
       "venue": "Shoesmith Domain",
       "kickoff": "6:30pm",
       "field": "SF6"
+    },
+    {
+      "id": "up-2026-12-18-hbcmens-optimate-me",
+      "date": "2026-12-18",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mens",
+      "opponent": "Optimate Me",
+      "venue": "Stanmore Bay Park",
+      "kickoff": "6:15pm",
+      "field": "2C"
+    },
+    {
+      "id": "up-2026-12-18-hbcmixed-running-on-prosecco",
+      "date": "2026-12-18",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mixed",
+      "opponent": "Running On Prosecco",
+      "venue": "Stanmore Bay Park",
+      "kickoff": "7:00pm",
+      "field": "2B"
     },
     {
       "id": "up-2026-27-wwmixed-11",
@@ -3453,5 +3615,6 @@
       "finish": "Plate semi-finalists",
       "tournamentMOTM": "Tom Barnett"
     }
-  ]
+  ],
+  "partialMatchReports": []
 }

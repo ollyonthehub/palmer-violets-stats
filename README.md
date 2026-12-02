@@ -366,3 +366,48 @@ These remain distinct players from other Connors. All 52 matches, tournament awa
 255 all-time goals across 52 matches.
 
 **GitHub update from V42:** Replace `data.json` and `data.js`. README is optional.
+
+
+## V44 — 1 December 2026 Warkworth Mixed match reports (pending)
+
+The two 1 December games are displayed in **2026/27 → Fixtures & pending scorecards** and linked from the overview. Both have confirmed scorers and selected MOTM awards, but full final scores (including opponents' goals) and complete appearances were not provided. They are stored in `data.json` as `partialMatchReports`, keyed by existing fixture IDs. They are not stored in `matches`, and therefore do **not** change goals, appearances, MOTM, match counts, opponent H2H, or winning streaks prematurely. Once the results and lineups arrive, promote each report to a completed `matches` record and remove both the report and its upcoming fixture.
+
+- Welcome to BP: Joshua Passingham 1 goal; selected MOTM Joshua Passingham. Final score and all appearances pending.
+- First IX: Max Boundy 1, Tama Coory 2, Joshua Passingham 2, Cayden Steffener 2, Tom Barnett 1, Connor Passingham 1; selected MOTM Tama Coory. Final score and all appearances pending.
+
+All previous V43 website features and statistics have been retained unchanged.
+
+
+## V45 — 1 December 2026 WW Mixed scores confirmed
+
+- **Welcome to BP** — 1–2 loss. Joshua Passingham scored and received match MOTM.
+- **First IX** — 9–1 win. Tama Coory 2, Joshua Passingham 2, Cayden Steffener 2, Max Boundy 1, Tom Barnett 1, Connor Passingham 1. Tama Coory was match MOTM.
+- Both V44 provisional fixtures are now completed match records, removed from the upcoming list. The goals and awards count towards all relevant 2026/27 and career totals, and the results count towards the head-to-head and win-streak archive.
+- **Full appearance lists are still pending**: both new matches have `lineupStatus: "partial"`. Only confirmed scorers/MOTM are present in the player arrays, so any other participants are not credited until confirmed; avoid treating the current lineup lengths as the final squad sizes.
+- The archived men's MVP votes and tournament records remain unchanged.
+
+
+## V46 — Complete lineups for 1 December 2026 WW Mixed
+
+Using V45 as the base, the previously incomplete lineups for the Welcome to BP (1–2) and First IX (9–1) games are confirmed as the same nine players: Oliver Graham, Connor Passingham, William Healey, Max Boundy, Tama Coory, Joshua Passingham, Jamison Lawrence, Cayden Steffener and Tom Barnett. Each has one appearance per match. The incomplete-lineup flags are removed from both matches, adding 11 appearances to the previously confirmed 7 (18 total appearances across the two games). All match goals, outcomes, MOTM selections and other statistics are unchanged.
+
+To update V45, replace only `data.json` and `data.js`.
+
+
+## V47 — HBC December fixture update (2 December 2026)
+
+Built from the full V46 website. Added six newly confirmed 2026/27 HBC pool fixtures, taken from screenshots of the published league fixture list; matches not involving Palmer Violets were excluded.
+
+**Hibiscus Coast Mens:**
+- Fri 4 Dec 2026, 6:15pm, vs Northern Soul — Stanmore Bay Park, field 3A.
+- Fri 11 Dec 2026, 7:00pm, vs Real Mid — Stanmore Bay Park, field 2A.
+- Fri 18 Dec 2026, 6:15pm, vs Optimate Me — Stanmore Bay Park, field 2C.
+
+**Hibiscus Coast Mixed:**
+- Fri 4 Dec 2026, 7:00pm, vs Two Spoons — Stanmore Bay Park, field 2B.
+- Fri 11 Dec 2026, 6:15pm, vs West Orewa Knights M — Stanmore Bay Park, field 3B.
+- Fri 18 Dec 2026, 7:00pm, vs Running On Prosecco — Stanmore Bay Park, field 2B.
+
+Seven previously scheduled Warkworth Mixed games are unchanged; now 13 upcoming fixtures in total. The archive retains 54 completed matches, 265 all-time goals, 33 recorded HBC Men's MVP votes, and the 13-match longest winning streak. No site source files were changed.
+
+**Update from V46:** replace `data.json` and `data.js`. `README.md` is optional.

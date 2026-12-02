@@ -1,3 +1,14 @@
+## V48 — Player Match History goals column (2 December 2026)
+
+- Added **GOALS** between COMPETITION and MOTM on individual player profiles’ Match History tables only.
+- Every ⚽ icon represents **one goal scored by that player in that game**. Games with no goals leave the column empty.
+- All six player-match-history columns share the available width evenly; DATE and SCORE are aligned to the outside edges and the middle four columns are centred.
+- On small screens the player-match-history list uses responsive cards with a dedicated goals field; on compact desktop/tablet widths the table can scroll within its panel if required.
+- No result, player, league, tournament, fixture, MVP vote or statistics data has changed from V47.
+- To install the update-only ZIP on an existing V47 site: replace **app.js** and **style.css**. README.md is optional.
+
+---
+
 # Palmer Violets — Statistics Website
 
 A read-only, responsive static website for Palmer Violets FC historical stats.

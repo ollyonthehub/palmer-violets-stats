@@ -690,3 +690,99 @@ img{max-width:100%}
 .streak-win{display:inline-block;font:900 9px 'Roboto Mono',monospace;background:#d9efdf;color:#17643b;padding:3px 5px;margin-left:2px}
 @media(max-width:950px){.win-streaks{grid-template-columns:1fr}.streak-card.streak-record{grid-column:auto}}
 @media(max-width:390px){.streak-head{padding:13px 11px 9px}.streak-summary{padding:0 11px 12px;font-size:10px}.streak-match{grid-template-columns:76px minmax(0,1fr) auto;gap:6px;padding:9px 10px}.streak-opponent{font-size:11px}.streak-result{font-size:13px}.streak-match time{white-space:normal;font-size:9px}}
+
+
+/* V42: tournament-wide award, deliberately separate from match MOTM votes. */
+.tournament-honours,.tournament-player-honours{display:flex;gap:15px;align-items:center;border:2px solid #c8a967;border-radius:5px;background:linear-gradient(100deg,#fff8e7,#fff 80%);padding:17px 19px;margin:0 0 20px;color:#553d21}
+.tournament-honour-symbol{flex:none;display:grid;place-items:center;width:49px;height:49px;background:#f5deb0;border:1px solid #c99843;border-radius:50%;font-size:24px;color:#8f611a}
+.tournament-honours .eyebrow{color:#926c34;margin-bottom:4px}
+.tournament-honours .muted{margin:6px 0 0;color:#6c5a49}
+.tournament-player-honours{margin:0 0 22px}
+.tournament-player-honours strong{display:block;font:800 10px 'Roboto Mono',monospace;letter-spacing:1px;color:#8b601a}
+.tournament-player-honours a{display:block;margin-top:4px;color:#4c2879;font-weight:800}
+.tournament-data-note{margin:20px 0;padding:13px 16px;background:#f8f4fc;border-left:4px solid #9d6cc4;font-size:13px;line-height:1.5;color:#594766}
+.scorer-unassigned .own-goal-avatar{background:#f3e4fa;color:#6d4294;border-color:#9f72bd}
+@media(max-width:640px){.tournament-honours,.tournament-player-honours{padding:13px;gap:10px}.tournament-honour-symbol{width:41px;height:41px}}
+
+/* V44 — partially reported matchdays without fabricating final results */
+.fixture-card-partial{border-color:rgba(158,111,222,.50);background:linear-gradient(145deg,var(--panel),rgba(103,60,144,.10))}
+.fixture-card-partial .fixture-label{color:#bd9cf5}
+.partial-match-report{border-top:1px solid var(--border);margin-top:16px;padding-top:15px}
+.partial-report-heading{display:flex;gap:7px;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:10px;letter-spacing:.65px;font-weight:800;color:#bca9d2}
+.partial-report-heading strong{color:#ddc8ff;background:rgba(121,65,180,.18);border:1px solid rgba(174,122,224,.29);border-radius:6px;padding:5px 8px;font-size:10px}
+.partial-report-label{font-size:11px;font-weight:800;color:var(--muted);margin:14px 0 7px}
+.partial-report-scorers{display:flex;flex-wrap:wrap;gap:7px}
+.partial-scorer,.partial-report-motm button{font:700 11px 'Space Grotesk',sans-serif;border:1px solid var(--border);color:var(--text);border-radius:7px;background:rgba(145,102,196,.12);padding:7px 9px;cursor:pointer}
+.partial-scorer:hover,.partial-report-motm button:hover{border-color:#a98bd1}
+.partial-scorer strong{color:#ddc7fc;margin-left:3px}
+.partial-report-motm{display:flex;gap:10px;align-items:center;margin:13px 0 0;font-size:11px;font-weight:800;color:var(--muted)}
+.partial-report-motm button{color:#e7c4ff}
+.partial-report-note{font-size:11px;line-height:1.55;color:var(--muted);margin:14px 0 0}
+.partial-summary-notice{border:1px solid rgba(174,122,224,.32);background:rgba(140,93,193,.10);border-radius:10px;padding:13px 16px;margin:18px 0;color:var(--text);font-size:12px;line-height:1.55}
+.partial-summary-notice a{font-weight:800;color:#e2c6ff}
+
+
+/* V48: six evenly spaced columns in player profiles' Match History only.
+   Other match tables stay on their original five-column layout. */
+.player-match-history .table-wrap table{
+  width:100%;
+  min-width:0;
+  table-layout:fixed;
+}
+.player-match-history thead th,
+.player-match-history tbody td{width:16.6667%;}
+/* The two outside columns sit at the edges; the four central fields share the table evenly. */
+.player-match-history th:first-child,
+.player-match-history .match-date-col{text-align:left;}
+.player-match-history th:last-child,
+.player-match-history .match-score-col{text-align:right;}
+.player-match-history th:nth-child(2),
+.player-match-history th:nth-child(3),
+.player-match-history th:nth-child(4),
+.player-match-history th:nth-child(5),
+.player-match-history .match-opponent-col,
+.player-match-history .match-comp-col,
+.player-match-history .match-goals-col,
+.player-match-history .match-motm-col{text-align:center;}
+.player-match-history .match-date-col,
+.player-match-history .match-opponent-col,
+.player-match-history .match-comp-col,
+.player-match-history .match-goals-col,
+.player-match-history .match-motm-col,
+.player-match-history .match-score-col{min-width:0;max-width:none;width:16.6667%;}
+.player-match-history .match-opponent-col strong,
+.player-match-history .match-comp-col{overflow-wrap:anywhere;}
+.player-match-history .match-goals-col{vertical-align:middle;}
+.player-history-goal-icons{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:1px 2px;max-width:100%;font-size:clamp(13px,1.15vw,19px);line-height:1.4;vertical-align:middle;}
+.player-history-goal-icons>span{display:inline-block;flex:none;}
+@media (min-width:641px) and (max-width:1050px){
+  .player-match-history .table-wrap{overflow-x:auto;}
+  .player-match-history .table-wrap table{min-width:690px;}
+  .player-match-history .match-date-col,
+  .player-match-history .match-score-col{white-space:nowrap;}
+}
+@media (max-width:640px){
+  /* Use the existing responsive match cards, giving Goals its own row. */
+  .player-match-history .responsive-table tbody .match-goals-col{
+    grid-column:1;
+    grid-row:4;
+    width:auto;max-width:100%;min-width:0;
+    text-align:left!important;
+    align-self:center;
+  }
+  .player-match-history .responsive-table tbody .match-motm-col{
+    grid-column:2;
+    grid-row:2 / span 3;
+    width:auto;
+  }
+  .player-match-history .responsive-table tbody .match-score-col{
+    grid-column:1 / -1;
+    grid-row:5;
+    width:auto;
+    text-align:left!important;
+  }
+  .player-match-history .responsive-table tbody .match-opponent-col,
+  .player-match-history .responsive-table tbody .match-comp-col{text-align:left!important;width:auto;}
+  .player-match-history .responsive-table tbody .match-date-col{width:auto;}
+  .player-history-goal-icons{font-size:19px;justify-content:flex-start;}
+}

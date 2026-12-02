@@ -1,3 +1,36 @@
+## V52 — Founding Nine Legacy Numbers (2 December 2026)
+
+- **Manual, club-approved founding nine order:** #1 Connor Passingham, #2 Oliver Graham (Olly), #3 Jamison Lawrence (Jamo), #4 Will Turner, #5 Max Boundy, #6 William Healey, #7 Joy Alinese, #8 David Kim, #9 Deja Pareta.
+- All legacy assignments **#10 through #33 remain unchanged**. For all other players debuting on the same day, the first-name alphabetical tie-break continues to apply.
+- The Records page explanatory note now explicitly recognises this exception; individual player profiles automatically display the new assigned number.
+- All 54 match records, 265 team goals, 13 upcoming fixtures, 33 men's MVP votes, player statistics, tournament history and other website features remain unchanged.
+- To install V52 Update Only over V51, replace **app.js, data.json and data.js**; README.md is optional. No CSS or image files need replacing.
+
+---
+
+## V51 — Club Legacy Numbers (2 December 2026)
+
+- **Every player has a permanent legacy number**, starting at #1 for the earliest club debutant, with an approved manual order for the nine founding players from 5 November 2024, and first-name alphabetical order (then full name) for all other same-day debutants.
+- 33 historical debutants currently have verified numbers (#1 Connor Passingham through #33 Leo Cunneen). The authoritative numbers are stored in `data.json` as `legacyNumbersByPlayer` and mirrored in `data.js`.
+- **Player profiles** show three facts: club debut, illustrated shirt number, and legacy number (linked to Records).
+- **Records** contains the complete, numbered legacy register with portraits, debut dates, first recorded opponents, and clickable player rows.
+- Numbers remain attached to the original player even if earlier match records are corrected. A new player who has an appearance but no stored legacy number is allocated the next available number automatically when the website renders. When committing a new debutant, add their number to `legacyNumbersByPlayer` in `data.json` to lock it in permanently; regenerate `data.js`. If historical data is corrected in a way that changes the true order of debuts, resolve the numbering deliberately rather than silently renumbering existing legacy players.
+- Legacy numbers are an all-time register; season and competition filters do not change them. The current register comes from the **recorded archive** and is not a claim about unrecorded early club members.
+- Install the Update Only ZIP over **V50**: replace `app.js`, `style.css`, `data.json`, `data.js`; README optional.
+- All match, player, tournament, MVP and fixture data are unchanged other than adding the new `legacyNumbersByPlayer` field.
+
+---
+
+## V50 — Tournament match order correction (2 December 2026)
+
+- Albany matches are ordered by their play sequence: Group Games 1–4, Plate quarter-final, Plate semi-final.
+- Correction confirmed: there were **four**, not five, group games. There is no missing match; all six tournament results are included.
+- Match archive, 2026/27 results and player match-history views use the explicit sequence for same-day tournament games (latest first in reverse-chronological views; earliest first on the tournament page). Winning-streak calculations also respect the sequence.
+- The six recorded match results remain six; all previous career/season stats, goals, MVP and tournament honours are preserved.
+- To install V49 Update Only over V48, replace **app.js**, **style.css**, **data.js** and **data.json**. README.md is optional.
+
+---
+
 ## V48 — Player Match History goals column (2 December 2026)
 
 - Added **GOALS** between COMPETITION and MOTM on individual player profiles’ Match History tables only.

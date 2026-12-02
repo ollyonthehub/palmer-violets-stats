@@ -2948,7 +2948,8 @@
           "motm": 0
         }
       ],
-      "motmStatus": "not-recorded"
+      "motmStatus": "not-recorded",
+      "tournamentOrder": 1
     },
     {
       "id": "26-14",
@@ -3009,7 +3010,8 @@
           "motm": 0
         }
       ],
-      "motmStatus": "not-recorded"
+      "motmStatus": "not-recorded",
+      "tournamentOrder": 2
     },
     {
       "id": "26-15",
@@ -3075,7 +3077,8 @@
           "motm": 0
         }
       ],
-      "motmStatus": "not-recorded"
+      "motmStatus": "not-recorded",
+      "tournamentOrder": 3
     },
     {
       "id": "26-16",
@@ -3141,7 +3144,8 @@
           "motm": 0
         }
       ],
-      "motmStatus": "not-recorded"
+      "motmStatus": "not-recorded",
+      "tournamentOrder": 4
     },
     {
       "id": "26-17",
@@ -3207,7 +3211,8 @@
           "motm": 0
         }
       ],
-      "motmStatus": "not-recorded"
+      "motmStatus": "not-recorded",
+      "tournamentOrder": 5
     },
     {
       "id": "26-18",
@@ -3268,7 +3273,8 @@
           "motm": 0
         }
       ],
-      "motmStatus": "not-recorded"
+      "motmStatus": "not-recorded",
+      "tournamentOrder": 6
     },
     {
       "id": "26-19",
@@ -3611,10 +3617,46 @@
       "location": "Albany",
       "venue": null,
       "format": "One-day tournament",
-      "notes": "Six games played on 28 November 2026 (Games 1–4, Plate quarter-final, Plate semi-final). Tom Barnett won the overall Tournament MOTM award. In the 4–2 win against Raw Beef, Cayden Steffener scored twice, Connor Passingham once and Christian Collins once.",
+      "notes": "Group stage: four matches, followed by the Plate quarter-final and Plate semi-final. Tom Barnett won the overall Tournament MOTM award. Against Raw Beef, Cayden Steffener scored twice, Connor Passingham once and Christian Collins once.",
       "finish": "Plate semi-finalists",
-      "tournamentMOTM": "Tom Barnett"
+      "tournamentMOTM": "Tom Barnett",
+      "groupGamesTotal": 4
     }
   ],
-  "partialMatchReports": []
+  "partialMatchReports": [],
+  "legacyNumbersByPlayer": {
+    "Connor Passingham": 1,
+    "David Kim": 8,
+    "Deja Pareta": 9,
+    "Jamison Lawrence": 3,
+    "Joy Alinese": 7,
+    "Max Boundy": 5,
+    "Oliver Graham": 2,
+    "Will Turner": 4,
+    "William Healey": 6,
+    "Cleo Carmichael": 10,
+    "Noah Smith": 11,
+    "Eva Pollock": 12,
+    "Benson Emmett": 13,
+    "Blake Boundy": 14,
+    "Jesse Attwood": 15,
+    "Connor Sheehan": 16,
+    "Joshua Passingham": 17,
+    "Connagh Webb": 18,
+    "Fabiano Jesus": 19,
+    "Micah Gibson": 20,
+    "Cayden Steffener": 21,
+    "Luke O'Malley": 22,
+    "Adam Atkinson": 23,
+    "Tom Barnett": 24,
+    "Taj Oliver": 25,
+    "Christian Collins": 26,
+    "Niva Smith": 27,
+    "Sofia Barnett": 28,
+    "Tama Coory": 29,
+    "Mika": 30,
+    "Daniel Saric": 31,
+    "Connor Benest": 32,
+    "Leo Cunneen": 33
+  }
 }

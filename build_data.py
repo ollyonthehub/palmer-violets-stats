@@ -26,7 +26,10 @@ def read(f,archivestart,logstart,mode):
    date=ds(row[1]);opp=row[2]; comp='Warkworth Mixed'; gf=int(row[4]);ga=int(row[5]); phase='League'; own=int(row[7] or 0)
   else:
    date=ds(row[2]);opp=row[3];comp="Hibiscus Coast Mens";gf=int(row[6]);ga=int(row[7]);phase=row[1];own=0
-  canonical='Funky Eh' if 'pupp' in opp.lower() or opp=='Funky Eh' else 'Bobby Dazzlers' if opp in ('Bobby Dazzler\'s','Bobby Dazzlers') else opp
+  # Canonical opponent names confirmed in club records; keep linked when rebuilding.
+  canonical='Funky Eh' if 'pupp' in opp.lower() or opp=='Funky Eh' else 'Bobby Dazzlers' if opp in ("Bobby Dazzler's",'Bobby Dazzlers') else 'WWPest' if opp.lower().replace(' ','') in ('wwpest','wwpests') else 'PRIMETIME' if opp.lower().replace(' ','') in ('primetimeplayers','primetime') else opp
+  if canonical in ('WWPest','PRIMETIME'):
+   opp=canonical
   match={'id':('24' if mode=='24' else '25')+'-'+str(idx),'season':'2024/25' if mode=='24' else '2025/26','competition':comp,'phase':phase,'date':date,'opponent':opp,'opponentId':canonical,'gf':gf,'ga':ga,'ownGoals':own,'players':players}
   matches.append(match)
 read('/mnt/data/Palmer_Violets_2024-25_Final_Season_Stats.xlsx',5,5,'24')

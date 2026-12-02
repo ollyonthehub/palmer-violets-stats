@@ -786,3 +786,71 @@ img{max-width:100%}
   .player-match-history .responsive-table tbody .match-date-col{width:auto;}
   .player-history-goal-icons{font-size:19px;justify-content:flex-start;}
 }
+
+/* V49: confirmed tournament game sequence, including unreported fifth group match. */
+.tournament-order-note{margin:0 0 13px;color:#6e5285;font-size:13px;line-height:1.6}
+.tournament-unreported-row{background:#fbf6ff}
+.tournament-unreported-row td{border-top:1px dashed #c2a4d5;border-bottom:1px dashed #c2a4d5}
+.tournament-unreported-row td strong{color:#623e82}
+.tournament-unreported-row .muted{color:#846c96}
+.tournament-pending-tag{display:inline-block;border:1px solid #ba9acb;background:#f2e7fa;color:#6c418a;font:800 10px/1.3 'Roboto Mono',monospace;padding:5px 7px;border-radius:3px;white-space:nowrap}
+@media(max-width:640px){.tournament-order-note{font-size:12px;padding:0 3px}}
+
+
+/* V51 — Permanent club legacy numbers, recorded by debut date with alphabetical
+   first-name tie-breaks, and displayed on profiles and in the Records register. */
+.profile-facts{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px}
+.profile-fact-legacy{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(145deg,#fff9f0 0%,#fff 56%,#f3e8ff 100%);border-top-color:#b08a3c}
+.profile-fact-legacy .profile-fact-label{color:#79561f}
+.profile-legacy-value{color:#4b2476;font:900 clamp(55px,7vw,92px)/.98 'Barlow Condensed',Impact,sans-serif;letter-spacing:1px;margin:12px 0 8px}
+.profile-legacy-hash{color:#b28b43;font-size:.52em;vertical-align:16%;margin-right:3px}
+.profile-legacy-link{display:inline-block;margin-top:10px;color:#71419f;font:800 11px/1.4 'DM Sans',system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px}
+.profile-legacy-link:hover,.profile-legacy-link:focus-visible{color:#4a206f}
+.legacy-register{background:#fff;border:2px solid #b7a0d0;border-top:5px solid #7f50b3;border-radius:4px;overflow:hidden;box-shadow:4px 5px 0 rgba(65,38,105,.1)}
+.legacy-register-intro{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 23px;background:linear-gradient(115deg,#f0e5fa,#fff 75%);border-bottom:1px solid #dbcbe8}
+.legacy-register-kicker{color:#6e438e;font:900 11px 'Roboto Mono',monospace;letter-spacing:1px}
+.legacy-register-intro p{font:600 13px/1.6 'DM Sans',system-ui,sans-serif;color:#655277;margin:8px 0 0}
+.legacy-register-count{display:flex;align-items:center;gap:9px;color:#633893;flex:none}
+.legacy-register-count strong{font:900 43px/1 'Barlow Condensed',Impact,sans-serif}
+.legacy-register-count span{font:900 10px 'Roboto Mono',monospace;letter-spacing:.8px}
+.legacy-register-scroll{width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+.legacy-register-table{border-collapse:collapse;width:100%;background:#fff;min-width:0}
+.legacy-register-table thead{background:#eae0f5}
+.legacy-register-table th{padding:13px 17px;text-align:left;color:#5a3481;font:900 11px 'Roboto Mono',monospace;letter-spacing:.7px;border-bottom:2px solid #9873bb}
+.legacy-register-table th:first-child,.legacy-register-table td:first-child{padding-left:24px;width:120px}
+.legacy-register-table th:nth-child(2){width:37%}
+.legacy-register-table th:nth-child(3){width:19%}
+.legacy-register-table td{padding:8px 17px;border-bottom:1px solid #e8e1f0;color:#483052;font:600 13px/1.4 'DM Sans',system-ui,sans-serif;vertical-align:middle}
+.legacy-register-table tr:last-child td{border-bottom:0}
+.legacy-register-table tbody tr:hover,.legacy-register-table tbody tr:focus-visible{background:#f4ecfb;cursor:pointer}
+.legacy-number-chip{display:inline-grid;place-items:center;min-width:44px;padding:5px 7px;color:#573080;background:#ecdefa;border:1px solid #c5a6e3;border-radius:4px;font:900 19px/1 'Barlow Condensed',Impact,sans-serif}
+.legacy-register-player{display:flex;align-items:center;gap:11px}
+.legacy-register-portrait{flex:none;display:inline-flex;width:35px;height:35px;border-radius:4px;overflow:hidden;border:1px solid #d0b9df;background:#e5d4f2}
+.legacy-register-portrait .player-photo,.legacy-register-portrait .player-photo-fallback{width:100%;height:100%;object-fit:cover;min-width:0;min-height:0}
+.legacy-register-portrait .player-photo-fallback{display:grid;place-items:center;font-size:11px}
+.legacy-register-name{font-weight:800;color:#371b56}
+.legacy-register-date time{white-space:nowrap}
+.legacy-register-opponent{color:#6c587c!important}
+@media(max-width:760px){
+ .profile-facts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+ .profile-fact-legacy{grid-column:1/-1;padding:14px 10px 16px}
+ .profile-legacy-value{font-size:64px;margin:7px 0 3px}
+ .legacy-register-intro{padding:15px 14px}
+ .legacy-register-table th,.legacy-register-table td{padding:10px 8px}
+ .legacy-register-table th:first-child,.legacy-register-table td:first-child{padding-left:14px;width:78px}
+ .legacy-register-portrait{width:31px;height:31px}
+ .legacy-register-player{gap:7px}
+}
+@media(max-width:560px){
+ .legacy-register-table thead{display:none}
+ .legacy-register-table,.legacy-register-table tbody{display:block;width:100%}
+ .legacy-register-table tbody tr{display:grid;grid-template-columns:67px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:1px 3px;border-bottom:1px solid #e8e1f0;padding:10px 10px}
+ .legacy-register-table tbody td{display:block;padding:1px 5px!important;border:0;min-width:0;overflow-wrap:anywhere}
+ .legacy-register-table tbody td:nth-child(1){grid-column:1;grid-row:1/span 2;align-self:center;text-align:center}
+ .legacy-register-table tbody td:nth-child(2){grid-column:2;grid-row:1;display:flex;align-items:center;gap:8px}
+ .legacy-register-table tbody td:nth-child(3){grid-column:2;grid-row:2;display:inline;font-size:11px;color:#745c87}
+ .legacy-register-table tbody td:nth-child(4){grid-column:2;grid-row:3;font-size:11px}
+ .legacy-register-table tbody td:nth-child(4)::before{content:'DEBUT VS ';font:800 9px 'Roboto Mono',monospace;letter-spacing:.2px;color:#9a78b5}
+ .legacy-number-chip{min-width:48px;font-size:22px}
+}
+@media(max-width:340px){.profile-facts{grid-template-columns:1fr}.profile-fact-legacy{grid-column:auto}}

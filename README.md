@@ -1,3 +1,13 @@
+## V53 — Bigger Legacy Number Player Grid (2 December 2026)
+
+- Replaced the Records → Legacy Numbers table with a responsive portrait-card **grid** (multiple cards per row on desktop and phones where practical).
+- Each card displays a **much larger player photo** (or player initials for anyone without a portrait), an oversized **legacy number**, player name, debut date and first opponent.
+- Each card remains clickable to open its player profile. The approved first-nine ordering and all 33 legacy numbers are unchanged.
+- This is a **presentation-only update**, with zero changes to match results, statistics, awards, fixtures, tournament records or player identities.
+- To install V53 Update Only over V52, replace **app.js** and **style.css**. README.md is optional.
+
+---
+
 ## V52 — Founding Nine Legacy Numbers (2 December 2026)
 
 - **Manual, club-approved founding nine order:** #1 Connor Passingham, #2 Oliver Graham (Olly), #3 Jamison Lawrence (Jamo), #4 Will Turner, #5 Max Boundy, #6 William Healey, #7 Joy Alinese, #8 David Kim, #9 Deja Pareta.

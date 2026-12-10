@@ -3393,9 +3393,245 @@
           "motm": 0
         }
       ]
+    },
+    {
+      "id": "26-21",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mens",
+      "phase": "League",
+      "date": "2026-12-04",
+      "opponent": "Northern Soul",
+      "opponentId": "Northern Soul",
+      "gf": 1,
+      "ga": 2,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 1,
+          "motm": 1
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Taj Oliver",
+          "goals": 0,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-22",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mixed",
+      "phase": "League",
+      "date": "2026-12-04",
+      "opponent": "Two Spoons",
+      "opponentId": "Two Spoons",
+      "gf": 0,
+      "ga": 0,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Leo Cunneen",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Christian Collins",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Taj Oliver",
+          "goals": 0,
+          "motm": 1
+        },
+        {
+          "name": "Sofia Barnett",
+          "goals": 0,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-23",
+      "season": "2026/27",
+      "competition": "Warkworth Mixed",
+      "phase": "League",
+      "date": "2026-12-08",
+      "opponent": "T-warriors",
+      "opponentId": "T-warriors",
+      "gf": 3,
+      "ga": 2,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 2,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 1,
+          "motm": 1
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Max Boundy",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tama Coory",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Joshua Passingham",
+          "goals": 0,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-24",
+      "season": "2026/27",
+      "competition": "Warkworth Mixed",
+      "phase": "League",
+      "date": "2026-12-08",
+      "opponent": "Straight Outta Warkworth",
+      "opponentId": "Straight Outta Warkworth",
+      "gf": 2,
+      "ga": 0,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tom Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 2,
+          "motm": 1
+        },
+        {
+          "name": "Max Boundy",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Tama Coory",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Jesse Attwood",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Joshua Passingham",
+          "goals": 0,
+          "motm": 0
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-08",
   "notes": [
     "Read-only public statistics. Source data updated through audited records.",
     "Hibiscus Coast Mixed Running on Prosecco match date confirmed as 16 October 2026; Cayden Steffener confirmed as MOTM.",
@@ -3418,7 +3654,14 @@
     "V44: First reports for Welcome to BP and First IX were provisional before final scores were confirmed.",
     "V45 (1 December 2026) confirmed Warkworth Mixed scores: Palmer Violets lost 1–2 to Welcome to BP (Joshua Passingham 1 goal and MOTM) and beat First IX 9–1 (Tama Coory 2, Joshua Passingham 2, Cayden Steffener 2, Max Boundy 1, Tom Barnett 1, Connor Passingham 1; Tama Coory MOTM). Full lineups were not supplied. Both are official completed results; each match is flagged lineupStatus=partial. The named goalscorers and MOTM are confirmed to have appeared, but other players are NOT guessed. Individual appearance totals may rise when the full lineups are supplied. 2026/27 HBC Mens MVP votes unchanged.",
     "V46 (2 December 2026): confirmed the full nine-player lineup in both Warkworth Mixed games played on 1 December against Welcome to BP and First IX: Oliver Graham, Connor Passingham, William Healey, Max Boundy, Tama Coory, Joshua Passingham, Jamison Lawrence, Cayden Steffener and Tom Barnett. Both match lineupStatus=partial markers removed. 11 additional previously unrecorded individual match appearances credited; the scores, goalscorers, MOTM, match totals, tournament statistics, winning streak record and MVP votes are unchanged.",
-    "2 December 2026: Six Palmer Violets HBC pool fixtures for 4, 11 and 18 December 2026 added from the published Sporty fixtures screenshots, with kick-off times and fields. Other teams’ fixtures excluded. No match results or statistics changed."
+    "2 December 2026: Six Palmer Violets HBC pool fixtures for 4, 11 and 18 December 2026 added from the published Sporty fixtures screenshots, with kick-off times and fields. Other teams’ fixtures excluded. No match results or statistics changed.",
+    "4 December 2026 HBC Mens confirmed result: Northern Soul 1–2 L. Nine appearances, Connagh Webb one goal. MOTM and men’s MVP votes not supplied. Second 2–1 defeat reported as Northern Soul with ten appearances, but the scheduled HBC Mixed opponent was Two Spoons; preserved separately as an uncounted provisional scorecard pending opponent and goalscorer confirmation. No assumed own goal or awarded MOTM.",
+    "4 December 2026 HBC Mixed provisional report correction: second result was a 0–0 draw (not a 1–2 loss). The listed ten appearances are retained provisionally. No scorer is missing because the match was goalless. Opponent remains unconfirmed (reported Northern Soul; scheduled Two Spoons).",
+    "4 December 2026 HBC confirmation: the second match was Hibiscus Coast Mixed vs Two Spoons, a 0–0 draw, with ten confirmed appearances (Connor Passingham, Connagh Webb, Leo Cunneen, Oliver Graham, William Healey, Jamison Lawrence, Christian Collins, Fabiano Jesus, Taj Oliver, Sofia Barnett). This supersedes the earlier provisional Northern Soul opponent report and removes the pending fixture. Match MOTM not provided. The separate HBC Mens vs Northern Soul 1–2 loss and Connagh Webb goal remain unchanged; no new men’s MVP votes were supplied.",
+    "4 December 2026 final MOTM confirmations: Connagh Webb selected MOTM for HBC Mens vs Northern Soul (1–2 loss); Taj Oliver selected MOTM for HBC Mixed vs Two Spoons (0–0 draw). No mens MVP vote figures supplied, so existing MVP voting table is unchanged.",
+    "8 December 2026, Warkworth Mixed: vs T-warriors 3–2 win (Oliver Graham x2, Connor Passingham x1; MOTM Connor Passingham) and vs Straight Outta Warkworth 2–0 win (Cayden Steffener x1; MOTM Cayden Steffener). Both lineups include a second entry for “Connor” without a surname. Connor Passingham was credited once in each match and the second Connor appearance left unresolved, not presumed to be Connor Benest. Seven named appearances vs T-warriors, eight vs Straight Outta Warkworth are credited pending clarification. The second team goal vs Straight Outta Warkworth is recorded as 1 unassigned goal, not assumed to be an own goal. Both completed fixtures removed from upcoming; all other records preserved.",
+    "8 December 2026 Warkworth Mixed lineup correction (V59): The second “Connor” in both originally supplied lineups was actually Tom Barnett. Tom is credited with one appearance in each match (T-warriors and Straight Outta Warkworth). Connor Passingham remains credited once per match. Both lineups are now confirmed complete: 8 and 9 appearances. No goals, MOTM, opposition scores or MVP votes changed; the second team goal vs Straight Outta Warkworth remains unassigned.",
+    "9 December 2026 scorer confirmation (V60): In the 8 December Warkworth Mixed 2–0 win against Straight Outta Warkworth, Cayden Steffener scored BOTH team goals (2), not just one. The previously unassigned second goal is now credited to Cayden; no team goal total, score, MOTM, appearances, legacy numbers, fixture or MVP points changed. This supersedes the scorer information for that match in prior notes."
   ],
   "awards": {
     "2024/25": {
@@ -3441,46 +3684,6 @@
     }
   },
   "upcomingFixtures": [
-    {
-      "id": "up-2026-12-04-hbcmens-northern-soul",
-      "date": "2026-12-04",
-      "season": "2026/27",
-      "competition": "Hibiscus Coast Mens",
-      "opponent": "Northern Soul",
-      "venue": "Stanmore Bay Park",
-      "kickoff": "6:15pm",
-      "field": "3A"
-    },
-    {
-      "id": "up-2026-12-04-hbcmixed-two-spoons",
-      "date": "2026-12-04",
-      "season": "2026/27",
-      "competition": "Hibiscus Coast Mixed",
-      "opponent": "Two Spoons",
-      "venue": "Stanmore Bay Park",
-      "kickoff": "7:00pm",
-      "field": "2B"
-    },
-    {
-      "id": "up-2026-27-wwmixed-07",
-      "date": "2026-12-08",
-      "season": "2026/27",
-      "competition": "Warkworth Mixed",
-      "opponent": "T-warriors",
-      "venue": "Shoesmith Domain",
-      "kickoff": "5:45pm",
-      "field": "SF3"
-    },
-    {
-      "id": "up-2026-27-wwmixed-08",
-      "date": "2026-12-08",
-      "season": "2026/27",
-      "competition": "Warkworth Mixed",
-      "opponent": "Straight Outta Warkworth",
-      "venue": "Shoesmith Domain",
-      "kickoff": "6:30pm",
-      "field": "SF7"
-    },
     {
       "id": "up-2026-12-11-hbcmixed-west-orewa-knights-m",
       "date": "2026-12-11",

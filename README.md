@@ -1,3 +1,21 @@
+# V63 — December Results Data Sync Fix
+
+This release fixes an **update-only packaging issue**: the V62 update-only download did not include the refreshed match data. The full V62 website did have the correct data; V63 puts the complete database into **both** downloads.
+
+## Important — upload ALL these files to the website root
+
+- `index.html`
+- `app.js`
+- `style.css`
+- `data.js`
+- `data.json`
+
+Replace the existing files of the same name on GitHub (do not put the files inside an additional nested folder). Commit/deploy the changes, then reload the website. The `index.html` references versioned scripts and stylesheet (`?v=63`) to bypass stale browser caches.
+
+The updated database includes 58 played matches, 271 Palmer Violets goals, 9 upcoming fixtures, the 4 December HBC results and the 8 December WW Mixed results, including Cayden Steffener's two goals vs Straight Outta Warkworth. The Guess the Player game, all career insights, legacy numbers, images and other site features remain intact.
+
+---
+
 # Palmer Violets — V61: Player Career Insights (10 December 2026)
 
 Based on V60. Adds a prominent, responsive **Career Insights** section to every player profile, without altering underlying match data:

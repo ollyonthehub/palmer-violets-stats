@@ -3629,9 +3629,89 @@
           "motm": 0
         }
       ]
+    },
+    {
+      "id": "26-25",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mixed",
+      "phase": "League",
+      "date": "2026-12-11",
+      "opponent": "West Orewa Knights",
+      "opponentId": "West Orewa Knights",
+      "gf": 7,
+      "ga": 1,
+      "ownGoals": 0,
+      "players": [
+        {
+          "name": "Mika",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Sofia Barnett",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Connagh Webb",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Connor Passingham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Cayden Steffener",
+          "goals": 1,
+          "motm": 0
+        },
+        {
+          "name": "Jamison Lawrence",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Taj Oliver",
+          "goals": 3,
+          "motm": 1
+        },
+        {
+          "name": "Oliver Graham",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "William Healey",
+          "goals": 0,
+          "motm": 0
+        },
+        {
+          "name": "Fabiano Jesus",
+          "goals": 2,
+          "motm": 0
+        }
+      ]
+    },
+    {
+      "id": "26-26",
+      "season": "2026/27",
+      "competition": "Hibiscus Coast Mens",
+      "phase": "League",
+      "date": "2026-12-11",
+      "opponent": "Real Mid",
+      "opponentId": "Real Mid",
+      "gf": 3,
+      "ga": 0,
+      "ownGoals": 0,
+      "forfeit": true,
+      "resultType": "awarded-forfeit",
+      "motmStatus": "not-applicable",
+      "players": []
     }
   ],
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-11",
   "notes": [
     "Read-only public statistics. Source data updated through audited records.",
     "Hibiscus Coast Mixed Running on Prosecco match date confirmed as 16 October 2026; Cayden Steffener confirmed as MOTM.",
@@ -3661,7 +3741,8 @@
     "4 December 2026 final MOTM confirmations: Connagh Webb selected MOTM for HBC Mens vs Northern Soul (1–2 loss); Taj Oliver selected MOTM for HBC Mixed vs Two Spoons (0–0 draw). No mens MVP vote figures supplied, so existing MVP voting table is unchanged.",
     "8 December 2026, Warkworth Mixed: vs T-warriors 3–2 win (Oliver Graham x2, Connor Passingham x1; MOTM Connor Passingham) and vs Straight Outta Warkworth 2–0 win (Cayden Steffener x1; MOTM Cayden Steffener). Both lineups include a second entry for “Connor” without a surname. Connor Passingham was credited once in each match and the second Connor appearance left unresolved, not presumed to be Connor Benest. Seven named appearances vs T-warriors, eight vs Straight Outta Warkworth are credited pending clarification. The second team goal vs Straight Outta Warkworth is recorded as 1 unassigned goal, not assumed to be an own goal. Both completed fixtures removed from upcoming; all other records preserved.",
     "8 December 2026 Warkworth Mixed lineup correction (V59): The second “Connor” in both originally supplied lineups was actually Tom Barnett. Tom is credited with one appearance in each match (T-warriors and Straight Outta Warkworth). Connor Passingham remains credited once per match. Both lineups are now confirmed complete: 8 and 9 appearances. No goals, MOTM, opposition scores or MVP votes changed; the second team goal vs Straight Outta Warkworth remains unassigned.",
-    "9 December 2026 scorer confirmation (V60): In the 8 December Warkworth Mixed 2–0 win against Straight Outta Warkworth, Cayden Steffener scored BOTH team goals (2), not just one. The previously unassigned second goal is now credited to Cayden; no team goal total, score, MOTM, appearances, legacy numbers, fixture or MVP points changed. This supersedes the scorer information for that match in prior notes."
+    "9 December 2026 scorer confirmation (V60): In the 8 December Warkworth Mixed 2–0 win against Straight Outta Warkworth, Cayden Steffener scored BOTH team goals (2), not just one. The previously unassigned second goal is now credited to Cayden; no team goal total, score, MOTM, appearances, legacy numbers, fixture or MVP points changed. This supersedes the scorer information for that match in prior notes.",
+    "11 December 2026: Hibiscus Coast Mixed beat West Orewa Knights 7–1 (also reported as Western Orewa Knights; linked to existing opponentId West Orewa Knights). Taj Oliver 3, Fabiano Jesus 2, Cayden Steffener 1, Connagh Webb 1; MOTM Taj Oliver; 10 listed appearances. Hibiscus Coast Mens were awarded a 3–0 forfeit win against Real Mid; the official team result counts, but no match was played and no player goals, appearances, clean sheet or MOTM/MVP votes are credited."
   ],
   "awards": {
     "2024/25": {
@@ -3684,26 +3765,6 @@
     }
   },
   "upcomingFixtures": [
-    {
-      "id": "up-2026-12-11-hbcmixed-west-orewa-knights-m",
-      "date": "2026-12-11",
-      "season": "2026/27",
-      "competition": "Hibiscus Coast Mixed",
-      "opponent": "West Orewa Knights M",
-      "venue": "Stanmore Bay Park",
-      "kickoff": "6:15pm",
-      "field": "3B"
-    },
-    {
-      "id": "up-2026-12-11-hbcmens-real-mid",
-      "date": "2026-12-11",
-      "season": "2026/27",
-      "competition": "Hibiscus Coast Mens",
-      "opponent": "Real Mid",
-      "venue": "Stanmore Bay Park",
-      "kickoff": "7:00pm",
-      "field": "2A"
-    },
     {
       "id": "up-2026-27-wwmixed-09",
       "date": "2026-12-15",
